@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Runtime SQLite database (auto-created & seeded on startup)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# TypeScript & Python caches
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.pyc
+
+# Local reference/inspiration & raw source assets
+ideas-1.png
+ideas-tryon.mp4
+ideasvisual.mp4
+assetsStreetwear/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
